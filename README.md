@@ -294,6 +294,46 @@ Las evidencias permiten comprobar:
 - La persistencia de los cambios después de reiniciar la aplicación.
 - El funcionamiento de la edición completa del TP11.
 
+- ## Cómo repetir las pruebas
+
+Para repetir las pruebas del proyecto, primero se debe iniciar el servidor:
+
+    npm start
+
+El servidor se ejecuta en el puerto `3000`.
+
+### Pruebas desde el navegador
+
+Ingresar a `http://localhost:3000/reservas` para acceder al listado de reservas.
+
+Desde la aplicación web se pueden realizar las siguientes operaciones:
+
+1. Consultar el listado de reservas.
+2. Crear una nueva reserva.
+3. Consultar los datos de una reserva.
+4. Modificar todos los datos de una reserva.
+5. Cambiar parcialmente el estado de una reserva.
+6. Consultar los datos de una reserva antes de eliminarla y confirmar su eliminación.
+
+### Pruebas desde Postman
+
+Con el servidor en funcionamiento, utilizar Postman para probar las rutas de la API:
+
+- **GET:** consultar todas las reservas.
+- **GET:** consultar una reserva por su identificador.
+- **POST:** crear una nueva reserva.
+- **PUT:** modificar todos los datos de una reserva.
+- **PATCH:** modificar parcialmente los datos de una reserva.
+- **DELETE:** eliminar una reserva.
+
+Para las operaciones que necesitan datos, seleccionar la pestaña **Body**, elegir **raw** y el formato **JSON**. Enviar los datos correspondientes a cada operación.
+
+Se deben verificar los códigos de respuesta HTTP y los datos devueltos por la API.
+
+### Evidencias
+
+Las capturas de pantalla de las pruebas realizadas se encuentran en la carpeta `evidencias` del proyecto.
+
 ## Estructura del proyecto
 
     tp-12-salas-crud-web-mongodb/
